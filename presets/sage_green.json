@@ -1,0 +1,18 @@
+{
+    "name": "Sage Green",
+    "description": "Calm, healing, and nature-inspired palette (Premium)",
+    "colors": {
+        "primary": "RGB(115, 147, 115)",
+        "accent": "RGB(214, 162, 173)",
+        "background": "RGB(250, 249, 246)",
+        "text_dark": "RGB(60, 60, 60)",
+        "text_light": "RGB(255, 255, 255)"
+    },
+    "fonts": {
+        "heading": "Georgia",
+        "body": "Arial"
+    },
+    "shapes": {
+        "organic_decor": true
+    }
+}
